@@ -47,7 +47,7 @@ I've worked across the full geospatial stack: drone flights → point cloud proc
 | 06 | [Green Hydrogen / Ammonia Power Supply Route Survey](#-project-06--green-hydrogen--ammonia-power-supply-corridor-survey) | Energy Transition | ArcGIS, Remote Sensing | ✅ Delivered |
 | 07 | [Cadastral Digitization & Land Parcel Mapping](#-project-07--cadastral-digitization--land-parcel-mapping) | Land Records / Agritech | QGIS, ArcGIS | ✅ Delivered |
 | 08 | [Automotive Research GIS Data Digitization – ARAI](#-project-08--automotive-research-gis-data-digitization--arai) | R&D / Automotive | QGIS, ArcGIS | ✅ Delivered |
-| 09 | [FOSSEE Geospatial Summer Fellowship – IIT Bombay](#-project-09--fossee-geospatial-summer-fellowship--iit-bombay-2025) | Open Source GIS | QGIS, Python, WebODM | ✅ 2025 |
+| 09 | [FOSSEE Geospatial Summer Fellowship – IIT Bombay](#-project-09--fossee-geospatial-summer-fellowship--iit-bombay-2023) | Open Source GIS | QGIS, Python, WebODM | ✅ 2025 |
 | 10 | [Smart Cities Geospatial Conference – IIT Kanpur & UoM](#-project-10--geospatial-technologies--smart-cities-conference) | Research / Academic | — | ✅ 2023 |
 
 ---
@@ -252,7 +252,7 @@ Digitized and structured spatial datasets for the Automotive Research Associatio
 
 ---
 
-## 🏆 PROJECT 09 · FOSSEE Geospatial Summer Fellowship – IIT Bombay 2025
+## 🏆 PROJECT 09 · FOSSEE Geospatial Summer Fellowship – IIT Bombay 2023
 
 **Institution:** IIT Bombay – FOSSEE (Free and Open Source Software for Education)
 **Year:** 2023 | **Type:** Competitive Fellowship
