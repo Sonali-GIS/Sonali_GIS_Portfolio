@@ -27,7 +27,7 @@
 
 ## 🌍 Who I Am
 
-I am a GIS professional with **4+ years of hands-on experience** turning raw spatial data into decisions that matter — from planning 765 kV transmission corridors for Adani & Tata, to counting trees with LiDAR for environmental compliance, to digitizing bridges in 3D for structural inspection reports.
+I am a GIS professional with **2+ years of hands-on experience** turning raw spatial data into decisions that matter — from planning 765 kV transmission corridors for Adani & Tata, to counting trees with LiDAR for environmental compliance, to digitizing bridges in 3D for structural inspection reports.
 
 I've worked across the full geospatial stack: drone flights → point cloud processing → feature extraction → geodatabase delivery. My work has directly supported projects for some of India's largest infrastructure developers.
 
