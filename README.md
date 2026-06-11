@@ -387,7 +387,6 @@ I am actively looking for GIS, Remote Sensing, and Spatial Analysis opportunitie
 | 📧 Email | [verma.sonali4rsgis@gmail.com](mailto:verma.sonali4rsgis@gmail.com) |
 | 💼 LinkedIn | [linkedin.com/in/sonaliverma4rsgis](https://www.linkedin.com/in/sonaliverma4rsgis) |
 | 📍 Location | Unnao / Ghaziabad, Uttar Pradesh, India |
-| 📞 Phone | +91 88404 73871 |
 
 ---
 
