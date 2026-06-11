@@ -15,7 +15,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sonaliverma4rsgis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sonaliverma4rsgis)
 [![Email](https://img.shields.io/badge/Email-verma.sonali4rsgis@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:verma.sonali4rsgis@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Uttar%20Pradesh%2C%20India-2ecc71?style=for-the-badge&logo=googlemaps&logoColor=white)]()
-[![IIT Bombay Fellow](https://img.shields.io/badge/IIT%20Bombay-FOSSEE%20Fellow%202025-FF6600?style=for-the-badge)](https://fossee.in)
+[![IIT Bombay Fellow](https://img.shields.io/badge/IIT%20Bombay-FOSSEE%20Fellow%202023-FF6600?style=for-the-badge)](https://fossee.in)
 
 ---
 
@@ -255,7 +255,7 @@ Digitized and structured spatial datasets for the Automotive Research Associatio
 ## 🏆 PROJECT 09 · FOSSEE Geospatial Summer Fellowship – IIT Bombay 2025
 
 **Institution:** IIT Bombay – FOSSEE (Free and Open Source Software for Education)
-**Year:** 2025 | **Type:** Competitive Fellowship
+**Year:** 2023 | **Type:** Competitive Fellowship
 
 ### Overview
 Selected for the prestigious FOSSEE Geospatial Summer Fellowship at IIT Bombay — a nationally competitive programme recognising excellence in open-source geospatial work. One of a small cohort selected from applicants across India.
@@ -319,7 +319,7 @@ Participated and contributed to a high-profile joint conference on Geospatial Te
 
 | Year | Award / Certification | Issuing Body |
 |------|----------------------|--------------|
-| 2025 | **FOSSEE Geospatial Summer Fellowship** | IIT Bombay |
+| 2023 | **FOSSEE Geospatial Summer Fellowship** | IIT Bombay |
 | 2025 | Python for Beginners | Simplilearn |
 | 2023 | **Notable Participant – FOSSEE Mapathon** | IIT Bombay |
 | 2023 | **Geospatial Technologies & Smart Cities Conference** | IIT Kanpur + Univ. of Melbourne |
@@ -373,7 +373,7 @@ Participated and contributed to a high-profile joint conference on Geospatial Te
               │   ├── Green hydrogen corridor surveys
               │   └── End-to-end project delivery
               │
-2025       ── FOSSEE Geospatial Summer Fellowship, IIT Bombay ⭐
+2023       ── FOSSEE Geospatial Summer Fellowship, IIT Bombay ⭐
 ```
 
 ---
